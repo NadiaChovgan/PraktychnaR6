@@ -11,8 +11,6 @@ int main()
     cin >> a;
     cout << "Введіть b: ";
     cin >> b;
-    cout << "Введіть c: ";
-    cin >> c;
 
     if (x < 0.6 && b + c != 0)
         F = a * x * x * x + b * b + c;
@@ -35,7 +33,7 @@ int main()
         F = x / c + x / a;
     }
 
-    cout << setw(8) << setprecision(3) << "F = " << F << endl;
+    cout << setprecision(3) << "F = " << F << endl;
 
     return 0;
 }
