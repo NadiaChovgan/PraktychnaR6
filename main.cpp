@@ -3,6 +3,6 @@
 using namespace std;
 int main()
 {
-    labR9
+    lab9
     return 0;
 }
